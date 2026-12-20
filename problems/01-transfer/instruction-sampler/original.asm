@@ -44,4 +44,4 @@ END START
 
 
 
-; [SOURCE]: D:\emu8086\emu8086\MySource\mycode.asm
+; [SOURCE]: 原始 emu8086 实验源码（本地路径已省略）
