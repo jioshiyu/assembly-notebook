@@ -1,6 +1,6 @@
 # 消耗台账
 
-> 记录方式：`python D:\Projects\workbench\scripts\wb.py usage --last 1`（DSH 会话统计，`provider_reported`）。
+> 记录方式：DSH 会话统计（`provider_reported`）。
 > 只记本仓库整理工作本身；一个"批"= 一次连续的实现 + 质检。
 
 | 时间 | 批次 | 完成题 | 本批 token | 备注 |

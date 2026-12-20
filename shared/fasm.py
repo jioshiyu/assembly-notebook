@@ -1,4 +1,4 @@
-"""fasm 编译封装（本机 fasm 随 emu8086 提供；找不到就报明确错误）。
+"""fasm 编译封装（优先用环境变量 FASM / PATH，其次常见安装位置；找不到就报明确错误）。
 
 沙箱约束：子进程不能用管道捕获输出（PermissionError），统一把 stdout/stderr
 重定向到 build/ 下的日志文件，再读文件判断成败。
@@ -11,7 +11,6 @@ from pathlib import Path
 
 CANDIDATES = [
     os.environ.get("FASM", ""),
-    r"D:\emu8086\emu8086\fasm\FASM.EXE",
     r"C:\Program Files\fasm\FASM.EXE",
     "fasm",
 ]
